@@ -152,7 +152,7 @@ int main(int argc, char *argv[]) {
   PPOHyperparameters params;
   params.num_steps = 1024;
   params.num_envs = num_envs;
-  const long total_timesteps = 100'000'000;
+  const long total_timesteps = 1'000'000;
   long updates = std::max(1L, total_timesteps / (params.num_steps * num_envs));
   std::cout << "Total updates: " << updates << std::endl;
 
