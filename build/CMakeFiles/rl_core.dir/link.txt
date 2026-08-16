@@ -1,2 +1,0 @@
-/usr/bin/ar qc librl_core.a CMakeFiles/rl_core.dir/src/quad_env.cpp.o CMakeFiles/rl_core.dir/src/ppo_agent.cpp.o CMakeFiles/rl_core.dir/src/network.cpp.o CMakeFiles/rl_core.dir/src/storage.cpp.o
-/usr/bin/ranlib librl_core.a

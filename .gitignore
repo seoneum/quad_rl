@@ -1,3 +1,25 @@
+# Build outputs
 build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.d
+*.a
+*.so
+
+# Training outputs and checkpoints
+runs/
+checkpoints/
 rl_quad/
 *.pt
+*.pth
+*.ckpt
+
+# Local logs and editor/agent state
+MUJOCO_LOG.TXT
+*.log
+.claude/
+.vscode/
+.idea/
